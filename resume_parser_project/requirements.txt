@@ -1,0 +1,8 @@
+pdfminer.six
+python-docx
+nltk
+tensorflow
+numpy
+pandas
+scikit-learn
+tk

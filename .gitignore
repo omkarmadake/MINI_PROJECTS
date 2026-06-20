@@ -1,0 +1,94 @@
+# =========================
+
+# Python
+
+# =========================
+
+.venv/
+venv/
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.env
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# =========================
+
+# Android Studio
+
+# =========================
+
+.gradle/
+.idea/
+local.properties
+**/build/
+*.apk
+*.aab
+
+# =========================
+
+# Node.js
+
+# =========================
+
+node_modules/
+
+# =========================
+
+# VS Code
+
+# =========================
+
+.vscode/
+
+# =========================
+
+# Large files
+
+# =========================
+
+*.zip
+*.rar
+*.7z
+*.iso
+*.exe
+*.msi
+*.mp4
+*.mov
+
+# =========================
+
+# Database / Logs
+
+# =========================
+
+*.log
+*.tmp
+
+# =========================
+
+# Ignore specific folders
+
+# =========================
+
+ai-frontend\
+chat-ai\
+EBS project\
+Hand_Gesture_Detection\
+multiple-disease-prediction-streamlit-app-main\
+Employee_Management_System\
+
+# =========================
+
+# Ignore specific files
+
+# =========================
+
+secret.txt
+apikey.txt
+config.env
